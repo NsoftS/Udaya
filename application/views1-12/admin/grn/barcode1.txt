@@ -1,0 +1,5 @@
+Company,ProductCode,ProductName,Price
+
+Lahiru Mobile and Communication,100533,MAC 6,220
+Lahiru Mobile and Communication,100533,MAC 6,220
+Lahiru Mobile and Communication,100533,MAC 6,220

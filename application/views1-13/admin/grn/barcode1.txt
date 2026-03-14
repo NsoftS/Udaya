@@ -1,0 +1,6 @@
+Company,ProductCode,ProductName,Price
+
+Lahiru Mobile and Communication,100539,IP5,220
+Lahiru Mobile and Communication,100539,IP5,220
+Lahiru Mobile and Communication,100539,IP5,220
+Lahiru Mobile and Communication,100539,IP5,220
